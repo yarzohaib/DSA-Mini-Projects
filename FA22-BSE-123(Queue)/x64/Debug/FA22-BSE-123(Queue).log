@@ -1,0 +1,6 @@
+﻿  FA22-BSE-123(Queue).cpp
+C:\Users\ooohhh\Documents\Semester 3\DSA\FA22-BSE-123(Queue)\FA22-BSE-123(Queue).cpp(63,20): error C2065: 'current': undeclared identifier
+C:\Users\ooohhh\Documents\Semester 3\DSA\FA22-BSE-123(Queue)\FA22-BSE-123(Queue).cpp(64,31): error C2065: 'current': undeclared identifier
+C:\Users\ooohhh\Documents\Semester 3\DSA\FA22-BSE-123(Queue)\FA22-BSE-123(Queue).cpp(65,17): error C2065: 'current': undeclared identifier
+C:\Users\ooohhh\Documents\Semester 3\DSA\FA22-BSE-123(Queue)\FA22-BSE-123(Queue).cpp(65,28): error C2065: 'current': undeclared identifier
+C:\Users\ooohhh\Documents\Semester 3\DSA\FA22-BSE-123(Queue)\FA22-BSE-123(Queue).cpp(67,27): error C2065: 'current': undeclared identifier
